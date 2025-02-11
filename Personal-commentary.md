@@ -1,0 +1,11 @@
+- OCI - standardizes containers
+- container(docker podman) is managed by container runtime(container d; crio)
+- namespace is a wrapper
+- cgroup = cpu group
+- union mount filesystem(overlays) - filesystem sandwich
+**- specify version codename during install**
+- sudo usermod -aG docker 'username' reboot (to fix permissions)
+- test working status with: docker run hello-world
+- pgadmin manages postgresql database(use this from now on)
+- bind > local vm
+- volume mount > docker
